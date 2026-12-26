@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit and booking | Caferia</title>
+  <meta name="description" content="Find Caferia, check opening hours and request a table.">
+  <meta name="theme-color" content="#0f2a21">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%230f2a21'/><path d='M8 11h13v7a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM21 13h2a3 3 0 0 1 0 6h-2' fill='none' stroke='%23ffb692' stroke-width='2.4'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Figtree:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="bar glass">
+      <a class="logo" href="index.html">Caferia</a>
+      <button class="burger btn clear" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a class="btn" href="contact.html" aria-current="page">Book a table</a>
+    </nav>
+    </div>
+  </header>
+
+  <main id="main">
+<section class="visit">
+      <img src="images/window-table.jpg" alt="" fetchpriority="high">
+      <div class="wrap split">
+        <div>
+          <h1>Come and sit with us</h1>
+          <p class="lead">Walk in any time, or ask us to hold a table.</p>
+          <dl class="facts">
+            <div><dt>Address</dt><dd data-shop="address"></dd></div>
+            <div><dt>Phone</dt><dd><a data-shop="phone"></a></dd></div>
+            <div><dt>Email</dt><dd><a data-shop="email"></a></dd></div>
+          </dl>
+        </div>
+        <form class="glass">
+          <h2>Request a table</h2>
+          <label class="half" for="name">Name<input id="name" name="name" required autocomplete="name"></label>
+          <label class="half" for="phone">Phone<input id="phone" name="phone" type="tel" required autocomplete="tel"></label>
+          <label class="half" for="date">Date<input id="date" name="date" type="date" required></label>
+          <label class="half" for="time">Time<input id="time" name="time" type="time" required></label>
+          <label for="guests">Guests<select id="guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option></select></label>
+          <label for="message">Anything we should know? (optional)<textarea id="message" name="message"></textarea></label>
+          <button class="btn">Write the email</button>
+          <p class="note">This opens your email app with the details filled in.</p>
+          <p id="sent" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div><a class="logo" href="index.html">Caferia</a></div>
+        <div><h2>Explore</h2><ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Visit and booking</a></li>
+        </ul></div>
+        <div><h2>Find us</h2><ul>
+          <li data-shop="address"></li>
+          <li><a data-shop="phone"></a></li>
+          <li><a data-shop="email"></a></li>
+        </ul></div>
+        <div><h2>Opening hours</h2><dl class="hours"></dl></div>
+      </div>
+      <p class="note">© 2026 Caferia. Photography from Unsplash.</p>
+    </div>
+  </footer>
+  <script src="script/script.js"></script>
+</body>
+</html>

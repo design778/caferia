@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Caferia</title>
+  <meta name="description" content="Coffee, tea, iced drinks, breakfast, lunch and sweets at Caferia.">
+  <meta name="theme-color" content="#0f2a21">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%230f2a21'/><path d='M8 11h13v7a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM21 13h2a3 3 0 0 1 0 6h-2' fill='none' stroke='%23ffb692' stroke-width='2.4'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Figtree:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="bar glass">
+      <a class="logo" href="index.html">Caferia</a>
+      <button class="burger btn clear" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html" aria-current="page">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a class="btn" href="contact.html">Book a table</a>
+    </nav>
+    </div>
+  </header>
+
+  <main id="main">
+<section class="opener">
+      <img src="images/tools.jpg" alt="Ground coffee, beans and a latte on wooden boards" fetchpriority="high">
+      <div class="wrap"><h1>The menu</h1><p class="lead">Coffee all day, breakfast until you’re ready for lunch, and something sweet whenever.</p></div>
+    </section>
+    <section class="band" id="list" style="padding-top:32px">
+      <div class="wrap">
+        <div class="filters glass" role="group" aria-label="Filter the menu"></div>
+        <div id="menu"></div>
+        <p class="note">Have an allergy? Please tell us before you order.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div><a class="logo" href="index.html">Caferia</a></div>
+        <div><h2>Explore</h2><ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Visit and booking</a></li>
+        </ul></div>
+        <div><h2>Find us</h2><ul>
+          <li data-shop="address"></li>
+          <li><a data-shop="phone"></a></li>
+          <li><a data-shop="email"></a></li>
+        </ul></div>
+        <div><h2>Opening hours</h2><dl class="hours"></dl></div>
+      </div>
+      <p class="note">© 2026 Caferia. Photography from Unsplash.</p>
+    </div>
+  </footer>
+  <script src="script/script.js"></script>
+</body>
+</html>

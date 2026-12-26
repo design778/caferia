@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Caferia</title>
+  <meta name="description" content="The room, the plants and the way we make coffee at Caferia.">
+  <meta name="theme-color" content="#0f2a21">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%230f2a21'/><path d='M8 11h13v7a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM21 13h2a3 3 0 0 1 0 6h-2' fill='none' stroke='%23ffb692' stroke-width='2.4'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Figtree:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="bar glass">
+      <a class="logo" href="index.html">Caferia</a>
+      <button class="burger btn clear" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a class="btn" href="contact.html">Book a table</a>
+    </nav>
+    </div>
+  </header>
+
+  <main id="main">
+<section class="opener">
+      <img src="images/dining-room.jpg" alt="The dining room with wire chairs, wooden tables and tall plants" fetchpriority="high">
+      <div class="wrap"><h1>A room that slows you down</h1></div>
+    </section>
+    <section class="band">
+      <div class="wrap split">
+        <div class="pair drift"><img src="images/counter.jpg" alt="The coffee counter under hanging bulbs" loading="lazy"><img src="images/cheers.jpg" alt="Friends holding three coffees together" loading="lazy"></div>
+        <div>
+          <h2>Daylight, leaves and a proper cup</h2>
+          <p>Caferia is built around a simple idea: coffee tastes better when nobody is hurrying you. So there are plants in every corner, light from above and tables made for staying.</p>
+          <p>Come alone with a book, or bring everyone. Order at the counter, sit where you like and we’ll carry it over.</p>
+        </div>
+      </div>
+    </section>
+    <section class="steps band">
+      <div class="wrap">
+        <h2>How we make your coffee</h2>
+        <ol class="drift">
+          <li><img src="images/grind.jpg" alt="Freshly ground coffee in a portafilter" loading="lazy"><h3>Grind to order</h3><p>Beans are ground moments before brewing, while the aroma is still in them.</p></li>
+          <li><img src="images/pour-over.jpg" alt="Hot water poured from a kettle over a coffee filter" loading="lazy"><h3>Brew with care</h3><p>We weigh the coffee and time the water, so your second cup matches your first.</p></li>
+          <li><img src="images/milk-pour.jpg" alt="Milk poured into a cup to make latte art" loading="lazy"><h3>Pour by hand</h3><p>Milk is steamed for each drink, then poured slowly to finish with a pattern.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="scene">
+      <img src="images/terrace.jpg" alt="Outdoor café tables on a cobbled street" loading="lazy">
+      <div class="wrap"><div class="glass drift"><h2>Sunny day? Sit outside</h2><p class="lead">The terrace opens whenever the weather lets it.</p><div class="row"><a class="btn" href="contact.html">Plan your visit</a></div></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div><a class="logo" href="index.html">Caferia</a></div>
+        <div><h2>Explore</h2><ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Visit and booking</a></li>
+        </ul></div>
+        <div><h2>Find us</h2><ul>
+          <li data-shop="address"></li>
+          <li><a data-shop="phone"></a></li>
+          <li><a data-shop="email"></a></li>
+        </ul></div>
+        <div><h2>Opening hours</h2><dl class="hours"></dl></div>
+      </div>
+      <p class="note">© 2026 Caferia. Photography from Unsplash.</p>
+    </div>
+  </footer>
+  <script src="script/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caferia | Café under glass</title>
+  <meta name="description" content="Caferia is a plant-filled café serving espresso, breakfast, lunch and homemade sweets.">
+  <meta name="theme-color" content="#0f2a21">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%230f2a21'/><path d='M8 11h13v7a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM21 13h2a3 3 0 0 1 0 6h-2' fill='none' stroke='%23ffb692' stroke-width='2.4'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Figtree:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="bar glass">
+      <a class="logo" href="index.html">Caferia</a>
+      <button class="burger btn clear" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a class="btn" href="contact.html">Book a table</a>
+    </nav>
+    </div>
+  </header>
+
+  <main id="main">
+<section class="hero">
+      <img src="images/glasshouse.jpg" alt="Caferia seen through leaves, with a wooden counter under a glass roof" fetchpriority="high">
+      <div class="wrap">
+        <div>
+          <h1>Coffee under a glass roof</h1>
+          <p class="lead">Good espresso, long breakfasts and cake after lunch, in a room full of plants and daylight.</p>
+          <div class="row"><a class="btn" href="menu.html">See the menu</a><a class="btn clear" href="contact.html">Book a table</a></div>
+        </div>
+        <aside class="glass"><h2>Come by</h2><dl class="hours"></dl></aside>
+      </div>
+    </section>
+
+    <section class="inside band">
+      <div class="wrap">
+        <svg viewBox="0 0 440 470" role="img" aria-label="A glass showing the layers of the chosen drink">
+          <defs>
+            <clipPath id="cup"><path d="M52 96H288L262 424Q260 440 244 440H96Q80 440 78 424Z"/></clipPath>
+            <linearGradient id="shine"><stop stop-color="#fff" stop-opacity=".55"/><stop offset=".22" stop-color="#fff" stop-opacity=".06"/><stop offset=".8" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".35"/></linearGradient>
+          </defs>
+          <ellipse cx="176" cy="452" rx="128" ry="12" fill="#9dbba9"/>
+          <g class="steam"><path d="M120 78q-14-16 0-32t0-32"/><path d="M170 78q-14-16 0-32t0-32"/><path d="M220 78q-14-16 0-32t0-32"/></g>
+          <g clip-path="url(#cup)">
+            <rect x="40" y="90" width="260" height="360" fill="#fff" opacity=".4"/>
+            <rect class="layer" id="foam" x="40" width="260" height="400" fill="#fff8ec"/>
+            <rect class="layer" id="milk" x="40" width="260" height="400" fill="#e2bd97"/>
+            <rect class="layer" id="water" x="40" width="260" height="400" fill="#8d5a38"/>
+            <rect class="layer" id="espresso" x="40" width="260" height="400" fill="#4b2616"/>
+            <rect class="layer" id="chocolate" x="40" width="260" height="400" fill="#260f0a"/>
+            <rect x="40" y="90" width="260" height="360" fill="url(#shine)"/>
+          </g>
+          <path d="M42 84H298L271 428Q269 450 247 450H93Q71 450 69 428Z" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M42 84H298L271 428Q269 450 247 450H93Q71 450 69 428Z" fill="none" stroke="#7fa390" stroke-width="1.5" stroke-linejoin="round"/>
+          <g class="tag" id="tag-foam"><path d="M300 0h24" stroke="#0f2a21" stroke-width="1.5"/><text x="334" y="6">Foam</text></g>
+          <g class="tag" id="tag-milk"><path d="M300 0h24" stroke="#0f2a21" stroke-width="1.5"/><text x="334" y="6">Milk</text></g>
+          <g class="tag" id="tag-water"><path d="M300 0h24" stroke="#0f2a21" stroke-width="1.5"/><text x="334" y="6">Water</text></g>
+          <g class="tag" id="tag-espresso"><path d="M300 0h24" stroke="#0f2a21" stroke-width="1.5"/><text x="334" y="6">Espresso</text></g>
+          <g class="tag" id="tag-chocolate"><path d="M300 0h24" stroke="#0f2a21" stroke-width="1.5"/><text x="334" y="6">Chocolate</text></g>
+        </svg>
+        <div>
+          <h2>What’s in your glass?</h2>
+          <p class="lead">Pick a drink and see how we build it.</p>
+          <div class="picks" role="group" aria-label="Choose a drink"></div>
+          <p class="about-drink" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="head"><h2>Start with one of these</h2><a class="btn clear" href="menu.html">Full menu</a></div>
+        <div class="tiles drift">
+        <a class="tile" href="menu.html"><img src="images/flat-white.jpg" alt="Three flat whites with latte art among green plants" loading="lazy"><span class="glass">Flat white <span class="price" data-price="Flat white"></span></span></a>
+        <a class="tile" href="menu.html"><img src="images/croissant.jpg" alt="Croissants being dusted with sugar" loading="lazy"><span class="glass">Butter croissant <span class="price" data-price="Butter croissant"></span></span></a>
+        <a class="tile" href="menu.html"><img src="images/iced-latte.jpg" alt="Iced latte in a glass on a wooden table" loading="lazy"><span class="glass">Iced latte <span class="price" data-price="Iced latte"></span></span></a>
+        <a class="tile" href="menu.html"><img src="images/pancakes.jpg" alt="A tall stack of banana pancakes with syrup" loading="lazy"><span class="glass">Banana pancakes <span class="price" data-price="Banana pancakes"></span></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene">
+      <img src="images/window-table.jpg" alt="A round table with a coffee press beside tall greenhouse windows" loading="lazy">
+      <div class="wrap"><div class="glass drift">
+        <h2>Keep the window table</h2>
+        <p class="lead">Tell us when you’re coming and how many you are. We’ll have the coffee on.</p>
+        <div class="row"><a class="btn" href="contact.html">Book a table</a><a class="btn clear" href="gallery.html">Look around</a></div>
+      </div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div><a class="logo" href="index.html">Caferia</a></div>
+        <div><h2>Explore</h2><ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Visit and booking</a></li>
+        </ul></div>
+        <div><h2>Find us</h2><ul>
+          <li data-shop="address"></li>
+          <li><a data-shop="phone"></a></li>
+          <li><a data-shop="email"></a></li>
+        </ul></div>
+        <div><h2>Opening hours</h2><dl class="hours"></dl></div>
+      </div>
+      <p class="note">© 2026 Caferia. Photography from Unsplash.</p>
+    </div>
+  </footer>
+  <script src="script/script.js"></script>
+</body>
+</html>
